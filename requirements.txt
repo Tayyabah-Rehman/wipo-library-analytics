@@ -1,0 +1,22 @@
+# torch/torchvision/numpy are installed manually from local .whl files
+# (cu124 GPU build) BEFORE running `pip install -r requirements.txt`, e.g.:
+#   pip install numpy-1.26.4-cp310-cp310-win_amd64.whl
+#   pip install torch-2.5.1+cu124-cp310-cp310-win_amd64.whl
+#   pip install torchvision-0.20.1+cu124-cp310-cp310-win_amd64.whl
+# Pinned here so pip recognizes them as already satisfied and does not
+# try to re-download a different torch build from PyPI.
+numpy==1.26.4
+torch==2.5.1
+torchvision==0.20.1
+
+requests
+pandas
+sqlalchemy
+chromadb
+langchain
+langchain-community
+sentence-transformers
+streamlit
+plotly
+reportlab
+python-dateutil
